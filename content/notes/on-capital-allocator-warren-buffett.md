@@ -1,7 +1,7 @@
 ---
 title: "On Capital Allocator | Warren Buffett"
 tags: ["on", "investing"]
-date: "2022-11-01"
+date: "2026-12-04"
 draft: false
 path: "/notes/on-capital-allocator-warren-buffett"
 ---
