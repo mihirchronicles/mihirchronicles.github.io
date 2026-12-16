@@ -52,3 +52,14 @@ Druckenmiller is a hedge fund manager. He managed money for George Soros (who fa
 - 45 years as a CIO, I’ve never seen such a constellation where there is no historic analogue. Right now I have more humility in terms of my views going forward than maybe ever. Very important to be open minded – the ending is not predictable. 2008 was a no brainer. This isn’t.
 - Will be surprised if I’m not short the dollar in the next 6 months as $14T has come into the US as we were the first to tighten and a story of American exceptionalism
 - Best advice from my mentor: he made me focus on what moves the stock price. You can’t just say Stan this is a great company, tell me how people will think differently in 18-24 months from what they think now. Do not invest in the present. The present does not move stock prices, change does.
+
+
+## Further reading
+<details>
+    <summary><strong>References</strong></summary>
+    <br>
+
+- [John Collison in conversation with Stanley Druckenmiller](https://www.youtube.com/watch?v=-7sWLIybWnQ)
+
+</details>
+<br />

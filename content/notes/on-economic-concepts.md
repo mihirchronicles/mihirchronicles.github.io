@@ -196,9 +196,6 @@ This is why balancing growth rate and interest rate is critical for policymakers
 - Debt: The First 5,000 Years by David Graeber
 
 **Articles**
-- [How Does The Stock Market Work? by Oliver Elfenbaum](https://www.youtube.com/watch?v=p7HKvqRI_Bo)
-- [All Revenue is Not Created Equal: The Keys to the 10X Revenue Club](https://abovethecrowd.com/2011/05/24/all-revenue-is-not-created-equal-the-keys-to-the-10x-revenue-club/)
-- [John Collison in conversation with Stanley Druckenmiller](https://www.youtube.com/watch?v=-7sWLIybWnQ)
 - [Milton Friedman Speaks: Money and Inflation](https://www.youtube.com/watch?v=B_nGEj8wIP0&list=PLqUrLZVp5yIjFE0X3UonZYYPWksgkLwXB&index=23&pp=gAQBiAQB)
 - [What is the national debt? by Fiscal Data](https://fiscaldata.treasury.gov/americas-finance-guide/national-debt/)
 - [What is the fiscal debt? by Fiscal Data](https://fiscaldata.treasury.gov/americas-finance-guide/national-deficit/)
