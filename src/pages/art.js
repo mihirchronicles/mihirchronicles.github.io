@@ -9,6 +9,7 @@ const ArtIndex = ({ data, location }) => {
   const siteTitle = data.site.siteMetadata?.title || `Title`
 
   const images = [
+    <StaticImage src="../images/art/walk.jpeg" alt="walk" className="gallery-image" />,
     <StaticImage src="../images/art/rain.jpeg" alt="rain" className="gallery-image" />,
     <StaticImage src="../images/art/chicity.png" alt="chi city" className="gallery-image" />,
     <StaticImage src="../images/art/beachday.png" alt="beach day" className="gallery-image" />,
@@ -27,6 +28,7 @@ const ArtIndex = ({ data, location }) => {
   ]
 
   const thumbnails = [
+    <StaticImage src="../images/art/walk.jpeg" alt="walk" />,
     <StaticImage src="../images/art/rain.jpeg" alt="rain" />,
     <StaticImage src="../images/art/chicity.png" alt="chi city" />,
     <StaticImage src="../images/art/beachday.png" alt="beach day" />,
