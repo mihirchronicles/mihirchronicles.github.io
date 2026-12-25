@@ -5,7 +5,7 @@ path: "/bookshelf/the-genius-of-birds"
 ---
 
 ## I. Brief Summary
-This book debunks the theory of “birds are unintelligent.” The book features several observations and reserarh studies focusing on various cognitieve capabilities of birds ranging from – social, vocal and spaital awareness. After reading this book, I certainly wante to get into birdwatching because they seem to be even more fascinating after reading this book.
+This book debunks the theory of “birds are unintelligent.” The book features several observations and reserarh studies focusing on various cognitieve capabilities of birds ranging from – social, vocal and spaital awareness. After reading this book, I certainly want to get into birdwatching because they seem to be even more fascinating after reading this book.
 
 ## II. Big Ideas
 - Ackerman explores classic examples of the exceptional intelligence of parrots, as well as lesser known instances of aviary acumen found in less exotic birds such as chickadees and sparrows.
