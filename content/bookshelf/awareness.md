@@ -5,7 +5,7 @@ path: "/bookshelf/awareness"
 ---
 
 ## I. Brief Summary
-A spiritual book with a lot of over generalization such as everyone is asleep and no one knows how to live. I tend to disagree with that. It also contains element of sel-help – genre I am trying to avoid. The book does challenge you to think deeply on what it means to live an awaken life through illustrative language.
+A spiritual book with a lot of over generalization such as everyone is asleep and no one knows how to live. I tend to disagree with that. It also contains element of self-help – genre I am trying to avoid. The book does challenge you to think deeply on what it means to live an awaken life through illustrative language.
 
 ## II. Big Ideas
 - You do not need to fix yourself or the world. You only need to observe and understand the environment around you through non-judgmental observation.
